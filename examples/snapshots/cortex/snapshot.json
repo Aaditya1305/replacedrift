@@ -1,0 +1,10 @@
+{
+  "Tool": "replacedrift",
+  "Version": "0.1.0",
+  "Files": {
+    "edit.json": "000790bef03d39aee9fa2c6c4e6155cebde350d452c9d5cdba79059d664232dd",
+    "go.mod.txt": "ef1d562751f05345c84b57b919d6e1585f7f21bd0d779be8cb553fab55c14e79",
+    "graph.txt": "7d1331e57327b4074c9b2e58249dc573a44d1208e3d03c38c484eb7c96ab0657",
+    "list.json": "e9199fbff9bdcfdda027d9d997131f68c9e6834d0f57ce2b63318cb70b74901f"
+  }
+}

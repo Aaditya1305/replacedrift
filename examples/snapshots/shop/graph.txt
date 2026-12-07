@@ -1,0 +1,7 @@
+example.com/shop example.com/b@v1.0.0
+example.com/shop example.com/lib@v1.5.0
+example.com/shop go@1.22
+example.com/b@v1.0.0 example.com/lib@v1.5.0
+example.com/b@v1.0.0 go@1.22
+example.com/lib@v1.5.0 go@1.22
+go@1.22 toolchain@go1.22

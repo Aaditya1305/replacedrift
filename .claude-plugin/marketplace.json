@@ -1,0 +1,14 @@
+{
+  "name": "replacedrift-marketplace",
+  "description": "Marketplace for replacedrift, which checks go.mod replace directives against the Go module graph.",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "replacedrift",
+      "source": "./plugin",
+      "description": "Find go.mod replace directives that hold a dependency back, no longer apply, or do nothing, with the modules that require a newer version."
+    }
+  ]
+}

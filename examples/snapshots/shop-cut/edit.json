@@ -1,0 +1,45 @@
+{
+	"Module": {
+		"Path": "example.com/shop"
+	},
+	"Go": "1.22",
+	"Require": [
+		{
+			"Path": "example.com/b",
+			"Version": "v1.0.0"
+		},
+		{
+			"Path": "example.com/lib",
+			"Version": "v1.5.0"
+		}
+	],
+	"Replace": [
+		{
+			"Old": {
+				"Path": "example.com/lib"
+			},
+			"New": {
+				"Path": "example.com/lib",
+				"Version": "v1.2.0"
+			}
+		},
+		{
+			"Old": {
+				"Path": "example.com/b",
+				"Version": "v0.9.0"
+			},
+			"New": {
+				"Path": "example.com/b",
+				"Version": "v1.0.0"
+			}
+		},
+		{
+			"Old": {
+				"Path": "example.com/gone"
+			},
+			"New": {
+				"Path": "../gone"
+			}
+		}
+	]
+}

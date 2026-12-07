@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["checking-go-mod-replace-directives"],
+    "query": "Dependabot bumped golang.org/x/net in our go.mod last week, but govulncheck still reports the old version. Why?",
+    "expected_behavior": [
+      "Runs run.sh in the module directory",
+      "Points to a held-back replace on golang.org/x/net if there is one, with the version the build really uses",
+      "Doesn't edit go.mod without being asked"
+    ]
+  },
+  {
+    "skills": ["checking-go-mod-replace-directives"],
+    "query": "Can we clean up the replace block in our go.mod? Some of these are years old.",
+    "expected_behavior": [
+      "Runs run.sh and separates held-back and not-applied replaces from unused ones",
+      "Uses git history to find why each held-back replace was added",
+      "Suggests removals and says to build and test after each"
+    ]
+  },
+  {
+    "skills": ["checking-go-mod-replace-directives"],
+    "query": "replacedrift exited 3 on our repo. Does that mean our replaces are fine?",
+    "expected_behavior": [
+      "Explains that exit 3 means no result",
+      "Shows the go command error it printed",
+      "Suggests fixing the module or the network access before running again"
+    ]
+  }
+]
